@@ -1,0 +1,1262 @@
+[
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683229.4939892,
+        "end_time": 1772683230.6684766,
+        "duration": 1.1744873523712158,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683230.6684766,
+        "end_time": 1772683230.958234,
+        "duration": 0.28975749015808105,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683230.958234,
+        "end_time": 1772683231.9862976,
+        "duration": 1.0280635356903076,
+        "max_threat_score": 0.45,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683231.9862976,
+        "end_time": 1772683232.284459,
+        "duration": 0.29816150665283203,
+        "max_threat_score": 0.45,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683232.284459,
+        "end_time": 1772683232.4804988,
+        "duration": 0.19603967666625977,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683232.4804988,
+        "end_time": 1772683232.671667,
+        "duration": 0.19116830825805664,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683232.671667,
+        "end_time": 1772683232.864472,
+        "duration": 0.19280481338500977,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683232.864472,
+        "end_time": 1772683233.067619,
+        "duration": 0.20314717292785645,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683233.067619,
+        "end_time": 1772683234.2114382,
+        "duration": 1.1438190937042236,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683234.2114382,
+        "end_time": 1772683234.3137915,
+        "duration": 0.10235333442687988,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683234.3137915,
+        "end_time": 1772683234.4164553,
+        "duration": 0.10266375541687012,
+        "max_threat_score": 0.325,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683234.4164553,
+        "end_time": 1772683234.5204122,
+        "duration": 0.10395693778991699,
+        "max_threat_score": 0.325,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683234.5204122,
+        "end_time": 1772683234.6317232,
+        "duration": 0.11131095886230469,
+        "max_threat_score": 0.325,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683234.6317232,
+        "end_time": 1772683234.7316165,
+        "duration": 0.09989333152770996,
+        "max_threat_score": 0.45,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683234.7316165,
+        "end_time": 1772683237.5031528,
+        "duration": 2.771536350250244,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683237.5031528,
+        "end_time": 1772683237.698587,
+        "duration": 0.1954340934753418,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683237.698587,
+        "end_time": 1772683237.8927045,
+        "duration": 0.19411754608154297,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683237.8927045,
+        "end_time": 1772683238.111577,
+        "duration": 0.2188725471496582,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683238.111577,
+        "end_time": 1772683238.2174294,
+        "duration": 0.10585236549377441,
+        "max_threat_score": 0.325,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683238.2174294,
+        "end_time": 1772683238.3215394,
+        "duration": 0.1041100025177002,
+        "max_threat_score": 0.25,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683238.3215394,
+        "end_time": 1772683238.743593,
+        "duration": 0.42205357551574707,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683238.743593,
+        "end_time": 1772683238.8617632,
+        "duration": 0.11817026138305664,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683238.8617632,
+        "end_time": 1772683239.4179065,
+        "duration": 0.5561432838439941,
+        "max_threat_score": 1.0,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683239.4179065,
+        "end_time": 1772683239.6341023,
+        "duration": 0.21619582176208496,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683239.6341023,
+        "end_time": 1772683239.738039,
+        "duration": 0.10393667221069336,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683239.738039,
+        "end_time": 1772683239.8408315,
+        "duration": 0.10279250144958496,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683239.8408315,
+        "end_time": 1772683240.047296,
+        "duration": 0.20646452903747559,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683240.047296,
+        "end_time": 1772683240.5434365,
+        "duration": 0.4961404800415039,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683240.5434365,
+        "end_time": 1772683241.7782624,
+        "duration": 1.234825849533081,
+        "max_threat_score": 0.525,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683241.7782624,
+        "end_time": 1772683241.9694343,
+        "duration": 0.19117188453674316,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683241.9694343,
+        "end_time": 1772683242.070495,
+        "duration": 0.10106062889099121,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683242.070495,
+        "end_time": 1772683242.707777,
+        "duration": 0.637282133102417,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683242.707777,
+        "end_time": 1772683242.7804253,
+        "duration": 0.07264828681945801,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683242.7804253,
+        "end_time": 1772683243.400395,
+        "duration": 0.6199696063995361,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683243.400395,
+        "end_time": 1772683243.6012485,
+        "duration": 0.20085358619689941,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683243.6012485,
+        "end_time": 1772683243.7700677,
+        "duration": 0.16881918907165527,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683243.7700677,
+        "end_time": 1772683243.867903,
+        "duration": 0.09783530235290527,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683243.867903,
+        "end_time": 1772683244.1995397,
+        "duration": 0.3316366672515869,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683244.1995397,
+        "end_time": 1772683244.3695552,
+        "duration": 0.17001557350158691,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683244.3695552,
+        "end_time": 1772683244.7047005,
+        "duration": 0.3351452350616455,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683244.7047005,
+        "end_time": 1772683244.7815382,
+        "duration": 0.07683777809143066,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683244.7815382,
+        "end_time": 1772683244.963398,
+        "duration": 0.18185973167419434,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683244.963398,
+        "end_time": 1772683245.2703662,
+        "duration": 0.30696821212768555,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683245.2703662,
+        "end_time": 1772683245.3637445,
+        "duration": 0.09337830543518066,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683245.3637445,
+        "end_time": 1772683245.6403458,
+        "duration": 0.27660131454467773,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683245.6403458,
+        "end_time": 1772683245.8185494,
+        "duration": 0.17820358276367188,
+        "max_threat_score": 0.6,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683245.8185494,
+        "end_time": 1772683246.7846217,
+        "duration": 0.9660723209381104,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683246.7846217,
+        "end_time": 1772683246.8766532,
+        "duration": 0.09203147888183594,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683246.8766532,
+        "end_time": 1772683247.0605423,
+        "duration": 0.18388915061950684,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683247.0605423,
+        "end_time": 1772683247.3363943,
+        "duration": 0.2758519649505615,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683247.3363943,
+        "end_time": 1772683247.6972823,
+        "duration": 0.3608880043029785,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683247.6972823,
+        "end_time": 1772683250.0846603,
+        "duration": 2.387377977371216,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683250.0846603,
+        "end_time": 1772683250.2755747,
+        "duration": 0.19091439247131348,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683250.2755747,
+        "end_time": 1772683250.3774624,
+        "duration": 0.10188770294189453,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683250.3774624,
+        "end_time": 1772683250.469685,
+        "duration": 0.09222269058227539,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683250.469685,
+        "end_time": 1772683252.7414255,
+        "duration": 2.271740436553955,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683252.7414255,
+        "end_time": 1772683252.8161094,
+        "duration": 0.07468390464782715,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683252.8161094,
+        "end_time": 1772683252.997076,
+        "duration": 0.18096661567687988,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683252.997076,
+        "end_time": 1772683253.1694632,
+        "duration": 0.17238712310791016,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683253.1694632,
+        "end_time": 1772683253.8556235,
+        "duration": 0.6861603260040283,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683253.8556235,
+        "end_time": 1772683254.0294142,
+        "duration": 0.17379069328308105,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683254.0294142,
+        "end_time": 1772683254.1204967,
+        "duration": 0.09108257293701172,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683254.1204967,
+        "end_time": 1772683254.2027948,
+        "duration": 0.08229804039001465,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683254.2027948,
+        "end_time": 1772683254.3134577,
+        "duration": 0.11066293716430664,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683254.3134577,
+        "end_time": 1772683254.3906665,
+        "duration": 0.0772087574005127,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683254.3906665,
+        "end_time": 1772683255.2826731,
+        "duration": 0.8920066356658936,
+        "max_threat_score": 0.6,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683255.2826731,
+        "end_time": 1772683255.3756874,
+        "duration": 0.09301424026489258,
+        "max_threat_score": 0.6,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683255.3756874,
+        "end_time": 1772683255.469771,
+        "duration": 0.09408354759216309,
+        "max_threat_score": 0.6,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683255.469771,
+        "end_time": 1772683255.7207127,
+        "duration": 0.25094175338745117,
+        "max_threat_score": 0.6,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683255.7207127,
+        "end_time": 1772683256.3586366,
+        "duration": 0.6379239559173584,
+        "max_threat_score": 0.5,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683256.3586366,
+        "end_time": 1772683256.5668314,
+        "duration": 0.20819473266601562,
+        "max_threat_score": 0.35,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683256.5668314,
+        "end_time": 1772683256.675737,
+        "duration": 0.10890555381774902,
+        "max_threat_score": 0.35,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683256.675737,
+        "end_time": 1772683256.7745364,
+        "duration": 0.09879946708679199,
+        "max_threat_score": 0.55,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683256.7745364,
+        "end_time": 1772683256.8742118,
+        "duration": 0.09967541694641113,
+        "max_threat_score": 0.8333333333333334,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683256.8742118,
+        "end_time": 1772683257.0937319,
+        "duration": 0.21952009201049805,
+        "max_threat_score": 0.8333333333333334,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683257.0937319,
+        "end_time": 1772683257.5764172,
+        "duration": 0.4826853275299072,
+        "max_threat_score": 0.8,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683257.5764172,
+        "end_time": 1772683257.6875749,
+        "duration": 0.11115765571594238,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683257.6875749,
+        "end_time": 1772683257.7845294,
+        "duration": 0.0969545841217041,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683257.7845294,
+        "end_time": 1772683257.8845942,
+        "duration": 0.10006475448608398,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683257.8845942,
+        "end_time": 1772683257.9876275,
+        "duration": 0.10303330421447754,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683257.9876275,
+        "end_time": 1772683258.095708,
+        "duration": 0.10808038711547852,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683258.095708,
+        "end_time": 1772683258.1935854,
+        "duration": 0.09787750244140625,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683258.1935854,
+        "end_time": 1772683258.2955446,
+        "duration": 0.101959228515625,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683258.2955446,
+        "end_time": 1772683258.400639,
+        "duration": 0.10509443283081055,
+        "max_threat_score": 0.675,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683258.400639,
+        "end_time": 1772683258.6119003,
+        "duration": 0.21126127243041992,
+        "max_threat_score": 0.675,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683258.6119003,
+        "end_time": 1772683258.8363771,
+        "duration": 0.22447681427001953,
+        "max_threat_score": 0.675,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683258.8363771,
+        "end_time": 1772683259.0375068,
+        "duration": 0.20112967491149902,
+        "max_threat_score": 0.75,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683259.0375068,
+        "end_time": 1772683260.0627706,
+        "duration": 1.025263786315918,
+        "max_threat_score": 0.4,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683260.0627706,
+        "end_time": 1772683260.1717052,
+        "duration": 0.10893464088439941,
+        "max_threat_score": 0.6,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683260.1717052,
+        "end_time": 1772683260.2786276,
+        "duration": 0.10692238807678223,
+        "max_threat_score": 0.6,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683260.2786276,
+        "end_time": 1772683260.5995457,
+        "duration": 0.32091808319091797,
+        "max_threat_score": 0.26666666666666666,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683260.5995457,
+        "end_time": 1772683260.9118736,
+        "duration": 0.31232786178588867,
+        "max_threat_score": 0.25,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683260.9118736,
+        "end_time": 1772683261.019471,
+        "duration": 0.10759735107421875,
+        "max_threat_score": 0.25,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683261.019471,
+        "end_time": 1772683261.128496,
+        "duration": 0.1090250015258789,
+        "max_threat_score": 0.16000000000000003,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683261.128496,
+        "end_time": 1772683261.611552,
+        "duration": 0.48305606842041016,
+        "max_threat_score": 0.27,
+        "num_people_start": 5
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683261.611552,
+        "end_time": 1772683261.9593756,
+        "duration": 0.3478236198425293,
+        "max_threat_score": 0.16000000000000003,
+        "num_people_start": 4
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683261.9593756,
+        "end_time": 1772683262.5177202,
+        "duration": 0.5583446025848389,
+        "max_threat_score": 0.4166666666666667,
+        "num_people_start": 5
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683262.5177202,
+        "end_time": 1772683262.6233683,
+        "duration": 0.10564804077148438,
+        "max_threat_score": 0.2333333333333333,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683262.6233683,
+        "end_time": 1772683262.727492,
+        "duration": 0.10412383079528809,
+        "max_threat_score": 0.2333333333333333,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683262.727492,
+        "end_time": 1772683262.8417792,
+        "duration": 0.11428713798522949,
+        "max_threat_score": 0.2333333333333333,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683262.8417792,
+        "end_time": 1772683263.0593996,
+        "duration": 0.2176203727722168,
+        "max_threat_score": 0.275,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683263.0593996,
+        "end_time": 1772683263.1734948,
+        "duration": 0.11409521102905273,
+        "max_threat_score": 0.25,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683263.1734948,
+        "end_time": 1772683264.0874634,
+        "duration": 0.913968563079834,
+        "max_threat_score": 0.8,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683264.0874634,
+        "end_time": 1772683264.2006903,
+        "duration": 0.11322689056396484,
+        "max_threat_score": 0.8,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683264.2006903,
+        "end_time": 1772683264.312679,
+        "duration": 0.11198878288269043,
+        "max_threat_score": 0.8,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683264.312679,
+        "end_time": 1772683265.1415038,
+        "duration": 0.8288247585296631,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683265.1415038,
+        "end_time": 1772683265.3343828,
+        "duration": 0.19287896156311035,
+        "max_threat_score": 0.6333333333333333,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683265.3343828,
+        "end_time": 1772683265.6286378,
+        "duration": 0.29425501823425293,
+        "max_threat_score": 1.0,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683265.6286378,
+        "end_time": 1772683265.821849,
+        "duration": 0.19321131706237793,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683265.821849,
+        "end_time": 1772683265.9069724,
+        "duration": 0.08512330055236816,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683265.9069724,
+        "end_time": 1772683266.0071633,
+        "duration": 0.10019087791442871,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683266.0071633,
+        "end_time": 1772683266.1037638,
+        "duration": 0.09660053253173828,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683266.1037638,
+        "end_time": 1772683266.3976867,
+        "duration": 0.29392290115356445,
+        "max_threat_score": 0.5,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "NORMAL",
+        "behavior": "PATROL",
+        "motion_command": "MOVE_FORWARD",
+        "start_time": 1772683266.3976867,
+        "end_time": 1772683266.604688,
+        "duration": 0.2070012092590332,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683266.604688,
+        "end_time": 1772683266.7059317,
+        "duration": 0.10124373435974121,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683266.7059317,
+        "end_time": 1772683266.8057973,
+        "duration": 0.09986567497253418,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683266.8057973,
+        "end_time": 1772683266.9059818,
+        "duration": 0.10018444061279297,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683266.9059818,
+        "end_time": 1772683267.2566502,
+        "duration": 0.35066843032836914,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683267.2566502,
+        "end_time": 1772683267.3635304,
+        "duration": 0.10688018798828125,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683267.3635304,
+        "end_time": 1772683267.6576147,
+        "duration": 0.2940843105316162,
+        "max_threat_score": 1.0,
+        "num_people_start": 3
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683267.6576147,
+        "end_time": 1772683268.081689,
+        "duration": 0.4240741729736328,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683268.081689,
+        "end_time": 1772683268.2916343,
+        "duration": 0.2099454402923584,
+        "max_threat_score": 1.0,
+        "num_people_start": 2
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683268.2916343,
+        "end_time": 1772683268.482746,
+        "duration": 0.19111156463623047,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683268.482746,
+        "end_time": 1772683268.6835327,
+        "duration": 0.20078682899475098,
+        "max_threat_score": 1.0,
+        "num_people_start": 0
+    },
+    {
+        "scene_type": "THREAT",
+        "behavior": "ALERT",
+        "motion_command": "INCREASE_ALTITUDE",
+        "start_time": 1772683268.6835327,
+        "end_time": 1772683268.794522,
+        "duration": 0.11098933219909668,
+        "max_threat_score": 1.0,
+        "num_people_start": 1
+    },
+    {
+        "scene_type": "SOCIAL",
+        "behavior": "OBSERVE",
+        "motion_command": "SLOW_APPROACH",
+        "start_time": 1772683268.794522,
+        "end_time": 1772683273.8677168,
+        "duration": 5.073194742202759,
+        "max_threat_score": 0.5,
+        "num_people_start": 1
+    }
+]
